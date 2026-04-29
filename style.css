@@ -1,0 +1,163 @@
+*{
+    padding: 0;
+    margin: 0;
+    border: none;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container{
+    width: 90%;
+    margin: 0 auto;
+}
+h2{
+    color: white;
+    font-size: 54px;
+    line-height: 70.4px;
+    letter-spacing: 1.92px;
+}
+p{
+    color: #FFFFFF80;
+    font-size: 26px;
+            line-height: 37.8px;
+    span{
+        color: white;
+    }
+}
+body{
+    background-color: black;
+}
+#header{
+    background-color: white;
+    .header{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        a{
+                color: black;
+            }
+        .sign{
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+        .headerNav{
+            display: flex;
+            gap: 60px;
+            align-items: center;
+            nav{
+                display: flex;
+                gap: 20px;
+            }
+            h2{
+                color: black;
+                font-size: 28px;
+            }
+        }
+    }
+}
+#section{
+    margin-top: 100px;
+    .section{
+        display: flex;
+        flex-direction: column;
+        gap: 50px;
+        .sectImg{
+            position: relative;
+            width: 904px;
+            left: 15%;
+            .tip{
+                position: absolute;
+                right: 0;
+            }
+            .umnyi{
+                
+            }
+        }
+        .sectBtn{
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            align-items: center;
+            a{
+                color: white;
+            }
+            button{
+                background-color: #FF4343;
+                width: 281px;
+                height: 66px;
+                color: white;
+                font-size: 23px;
+            }
+        }
+        .sectText{
+            display: flex;
+            flex-direction: column;
+            gap: 55px;
+            text-align: center;
+            h1{
+                color: white;
+                font-size: 63px;
+                font-weight: 400;
+            }
+        }
+    }
+}
+#hero{
+    margin-top: 100px;
+    .hero{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        .heroImg{
+            position: relative;
+            width: 500px;
+            margin-bottom: 600px;
+            right: -100px;
+            .man{
+                position: absolute;
+            }
+            .phone{
+                position: absolute;
+                left: -300px;
+            }
+        }
+        .heroText{
+            width: 500px;
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            margin-top: 100px;
+        }
+    }
+}
+#main{
+    margin-top: 100px;
+    .main{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 500px;
+        .mainText{
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            width: 500px;
+            position: relative;
+            right: -800px;
+            top: 300px;
+        }
+        .mainImg{
+            position: relative;
+            .lemon{
+                position: absolute;
+            }
+            .dz{
+                position: absolute;
+                left: 0;
+            }
+        }
+    }
+}
+.interact{
+    margin-top: 400px;
+}
